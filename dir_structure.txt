@@ -1,0 +1,43 @@
+js-ts-react-30-days/
+│
+├── 01-javascript/
+│   ├── day01-basics/
+│   ├── day02-functions/
+│   ├── day03-objects-arrays/
+│   ├── day04-control-flow/
+│   ├── day05-async/
+│   ├── day06-es6/
+│   └── day07-mini-project/
+│
+├── 02-typescript/
+│   ├── day08-ts-basics/
+│   ├── day09-functions/
+│   ├── day10-interfaces/
+│   ├── day11-arrays-enums/
+│   ├── day12-advanced-types/
+│   ├── day13-generics/
+│   └── day14-ts-project/
+│
+├── 03-react/
+│   ├── day15-components/
+│   ├── day16-state/
+│   ├── day17-lists/
+│   ├── day18-effects/
+│   ├── day19-forms/
+│   ├── day20-react-ts/
+│   ├── day21-react-mini-project/
+│
+├── 04-advanced-react/
+│   ├── day22-reusability/
+│   ├── day23-context/
+│   ├── day24-custom-hooks/
+│   ├── day25-performance/
+│   ├── day26-structure/
+│   └── day27-testing/
+│
+├── 05-capstone-project/
+│   ├── src/
+│   ├── README.md
+│
+├── README.md
+└── .gitignore
